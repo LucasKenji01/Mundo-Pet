@@ -1,0 +1,9 @@
+main {
+  max-width: 54.4375rem;
+  margin-block: .5625rem 2.75rem;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: .75rem 1.25rem;
+}
