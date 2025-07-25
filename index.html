@@ -7,7 +7,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mundo Pet</title>
-  <link rel="stylesheet" href="./src/css/index.css">
   <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 </head>
 
@@ -25,9 +24,9 @@
         <h1>Sua agenda</h1>
         <p>Aqui você pode ver todos os clientes e serviços agendados para hoje.</p>
       </div>
-      <label for="date">
+      <label for="schedule-date">
         <img src="./src/assets/icons/calendar.svg" alt="ícone de calendário">
-        <input type="date" title="date" id="date">
+        <input type="date" name="schedule-date" id="schedule-date">
       </label>
     </header>
 
@@ -141,8 +140,8 @@
     
   </main>
   
-  <div class="button-new-item">
-    <button>Novo agendamento</button>
+  <div class="button-modal">
+    <button id="button-open-modal">Novo agendamento</button>
   </div>
 </body>
 

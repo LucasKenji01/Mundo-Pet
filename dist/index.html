@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mundo Pet</title>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="icon" href="img-logo.svg"><script defer src="main.js"></script></head>
+
+<body>
+  <div class="space-logo">
+    <div class="container-logo">
+      <img src="./src/assets/icons/img-logo.svg" alt="Imagem logo Mundo Pet">
+      <p>Mundo Pet</p>
+    </div>
+  </div>
+
+  <main>
+    <header>
+      <div class="header-text">
+        <h1>Sua agenda</h1>
+        <p>Aqui você pode ver todos os clientes e serviços agendados para hoje.</p>
+      </div>
+      <label for="date">
+        <img src="./src/assets/icons/calendar.svg" alt="ícone de calendário">
+        <input type="date" title="date" id="date">
+      </label>
+    </header>
+
+    <div class="schedule">
+      <div class="period">
+        <div class="period-header">
+          <div>
+            <img src="./src/assets/icons/morning.svg" alt="ícone de manhã">
+            <h2>Manhã</h2>
+          </div>
+          <p>09h-12h</p>
+        </div>
+
+        <div class="period-content">
+          <div class="item">
+            <div class="item-info">
+              <div class="item-info-header">
+                <p class="hour" id="hour"><strong>09:00</strong></p>
+                <div>
+                  <p id="pet"><strong>Thor</strong></p>
+                  <p id="owner">/ Fernanda Costa</p>
+                </div>
+              </div>
+              <p class="item-info-task">Vacinação</p>
+            </div>
+            <a href="#">Remover agendamento</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="period">
+        <div class="period-header">
+          <div>
+            <img src="./src/assets/icons/afternoon.svg" alt="ícone de tarde">
+            <h2>Tarde</h2>
+          </div>
+          <p>13h-18h</p>
+        </div>
+
+        <div class="period-content">
+          <div class="item">
+            <div class="item-info">
+              <div class="item-info-header">
+                <p id="hour"><strong>13:00</strong></p>
+                <div>
+                  <p id="pet"><strong>Mel</strong></p>
+                  <p id="owner">/ João Souza</p>
+                </div>
+              </div>
+              <p class="item-info-task">Corte de Unhas</p>
+            </div>
+            <a href="#">Remover agendamento</a>
+          </div>
+          
+          <div class="item">
+            <div class="item-info">
+              <div class="item-info-header">
+                <p id="hour"><strong>14:00</strong></p>
+                <div>
+                  <p id="pet"><strong>Bella</strong></p>
+                  <p id="owner">/ Pedro Martins</p>
+                </div>
+              </div>
+              <p class="item-info-task">Aplicação de Anti-pulgas</p>
+            </div>
+            <a href="#">Remover agendamento</a>
+          </div>
+          
+          <div class="item">
+            <div class="item-info">
+              <div class="item-info-header">
+                <p id="hour"><strong>15:00</strong></p>
+                <div>
+                  <p id="pet"><strong>Simba</strong></p>
+                  <p id="owner">/ Juliana Rocha</p>
+                </div>
+              </div>
+              <p class="item-info-task">Tosa Higiênica</p>
+            </div>
+            <a href="#">Remover agendamento</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="period">
+        <div class="period-header">
+          <div>
+            <img src="./src/assets/icons/night.svg" alt="ícone de noite">
+            <h2>Noite</h2>
+          </div>
+          <p>19h-21h</p>
+        </div>
+
+        <div class="period-content">
+          <div class="item">
+            <div class="item-info">
+              <div class="item-info-header">
+                <p id="hour"><strong>20:00</strong></p>
+                <div>
+                  <p id="pet"><strong>Max</strong></p>
+                  <p id="owner">/ Camila Santos</p>
+                </div>
+              </div>
+              <p class="item-info-task">Limpeza de Dentes</p>
+            </div>
+            <a href="#">Remover agendamento</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  </main>
+  
+  <div class="button-new-item">
+    <button>Novo agendamento</button>
+  </div>
+</body>
+
+</html>
