@@ -1,0 +1,20 @@
+.button-new-item {
+  background-color: var(--background-tertiary);
+  height: 5.25rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (width >= 90em) {
+  .button-new-item {
+    position: relative;
+    height: 0;
+
+    & button {
+      position: fixed;
+      bottom: 33px;
+      right: 30px;
+    }
+  }
+}

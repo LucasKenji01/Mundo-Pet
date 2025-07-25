@@ -1,0 +1,13 @@
+button {
+  -webkit-appearance: none;
+  appearance: none;
+  border: none;
+  height: 3rem;
+  padding: .75rem 1.5rem;
+  background-color: var(--background-brand);
+  border-radius: .5rem;
+  font: var(--label-large);
+  color: #050505;
+  text-transform: uppercase;
+  cursor: pointer;
+}
