@@ -11,3 +11,6 @@ import "./css/header.css";
 import "./css/schedule.css";
 import "./css/button-modal.css";
 import "./css/utils.css";
+import "./css/modal.css";
+
+import "./utils/modal.js";

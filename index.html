@@ -24,7 +24,7 @@
         <h1>Sua agenda</h1>
         <p>Aqui você pode ver todos os clientes e serviços agendados para hoje.</p>
       </div>
-      <label for="schedule-date">
+      <label for="schedule-date" class="schedule-date">
         <img src="./src/assets/icons/calendar.svg" alt="ícone de calendário">
         <input type="date" name="schedule-date" id="schedule-date">
       </label>
@@ -80,7 +80,7 @@
             </div>
             <a href="#">Remover agendamento</a>
           </div>
-          
+
           <div class="item">
             <div class="item-info">
               <div class="item-info-header">
@@ -94,7 +94,7 @@
             </div>
             <a href="#">Remover agendamento</a>
           </div>
-          
+
           <div class="item">
             <div class="item-info">
               <div class="item-info-header">
@@ -137,11 +137,66 @@
         </div>
       </div>
     </div>
-    
   </main>
-  
+
   <div class="button-modal">
-    <button id="button-open-modal">Novo agendamento</button>
+    <button type="button" id="button-open-modal">Novo agendamento</button>
+  </div>
+
+  <div class="container-modal display-none">
+    <div class="modal">
+      <button type="button" class="close-button">
+        <img src="src/assets/icons/close.svg" alt="ícone de fechar">
+      </button>
+      <div class="modal-header">
+        <h1>Agende um atendimento</h1>
+        <p>Preencha os dados do cliente para realizar o agendamento:</p>
+      </div>
+
+      <form action="post">
+        <div class="inputs">
+          <div class="text-field">
+            <label for="guardian">Nome do tutor</label>
+            <input type="text" id="guardian" name="guardian" placeholder="Nome do tutor" required>
+          </div>
+
+          <div class="text-field">
+            <label for="pet">Nome do pet</label>
+            <input type="text" id="pet" name="pet" placeholder="Nome do pet" required>
+          </div>
+
+          <div class="text-field">
+            <label for="phone">Telefone</label>
+            <input type="tel" id="phone" name="phone" placeholder="(00) 00000-0000" required>
+          </div>
+
+          <div class="text-field">
+            <label for="description-service">Descrição do serviço</label>
+            <textarea name="description-service" id="description-service" placeholder="Descrição do serviço"></textarea>
+          </div>
+
+          <div class="text-field date-hour">
+            <div class="text-field-date">
+              <span>Data</span>
+              <label for="form-date" class="input-date-hour">
+                <img src="./src/assets/icons/calendar.svg" alt="ícone de calendário">
+                <input type="date" name="form-date" id="form-date">
+              </label>
+            </div>
+            
+            <div class="text-field-hour">
+              <span>Hora</span>
+              <label for="form-hour" class="input-date-hour">
+                <img src="./src/assets/icons/clock.svg" alt="ícone de relógio">
+                <input type="time" name="form-hour" id="form-hour">
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <button type="submit">Agendar</button>
+      </form>
+    </div>
   </div>
 </body>
 
