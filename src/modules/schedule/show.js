@@ -1,6 +1,5 @@
 import dayjs from "dayjs";
 import { scheduleFetchByDay } from "../../services/schedule-fetch-by-day";
-import { scheduleRemove } from "../../services/schedule-remove";
 
 const morning = document.getElementById("morning");
 const afternoon = document.getElementById("afternoon");
@@ -18,7 +17,6 @@ export async function schedulesDay() {
   const date = selectedDate.value;
   
   const dailySchedules = await scheduleFetchByDay({ date });
-  // console.log(dailySchedules[0].when);
 
   for(let i = 0; i <= dailySchedules.length - 1; i++) {
     const item = document.createElement("div");

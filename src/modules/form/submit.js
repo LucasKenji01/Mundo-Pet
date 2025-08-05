@@ -1,6 +1,10 @@
 import dayjs from "dayjs";
 import { scheduleNew } from "../../services/schedule-new";
 import { validDate } from "../input-date/validDate";
+import { schedulesDay } from "../schedule/show";
+
+const containerModal = document.querySelector(".container-modal");
+const selectedDate = document.getElementById("schedule-date");
 
 const form = document.querySelector("form");
 const formTutor = document.getElementById("form-tutor");
@@ -17,7 +21,6 @@ form.onsubmit = async (event) => {
   event.preventDefault();
 
   try {
-
     const tutor = formTutor.value.trim();
     const pet = formPet.value.trim();
     const description = formDescription.value;
@@ -38,6 +41,10 @@ form.onsubmit = async (event) => {
       description,
       when
     });
+
+    clearForm();
+    selectedDate.value = dayjs(date).format("YYYY-MM-DD");
+    schedulesDay();
 
   } catch (error) {
     alert("Não foi possível realizar o agendamento.");
@@ -63,3 +70,14 @@ formHour.addEventListener("focusout", () => {
 })
 
 validDate(formDate);
+
+function clearForm() {
+  formTutor.value = "";
+  formPet.value = "";
+  formPhone.value = "";
+  formDescription.value = "";
+  formDate.value = "";
+  formHour.value = "";
+
+  containerModal.classList.add("display-none");
+}
