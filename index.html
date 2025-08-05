@@ -40,20 +40,20 @@
           <p>09h-12h</p>
         </div>
 
-        <div class="period-content">
-          <div class="item">
+        <div class="period-content" id="morning">
+          <!-- <div class="item">
             <div class="item-info">
               <div class="item-info-header">
                 <p class="hour" id="hour"><strong>09:00</strong></p>
                 <div>
                   <p id="pet"><strong>Thor</strong></p>
-                  <p id="owner">/ Fernanda Costa</p>
+                  <p id="tutor">/ Fernanda Costa</p>
                 </div>
               </div>
               <p class="item-info-task">Vacinação</p>
             </div>
-            <a href="#">Remover agendamento</a>
-          </div>
+            <a href="#" class="remove-item" >Remover agendamento</a>
+          </div> -->
         </div>
       </div>
 
@@ -66,19 +66,19 @@
           <p>13h-18h</p>
         </div>
 
-        <div class="period-content">
-          <div class="item">
+        <div class="period-content" id="afternoon">
+          <!-- <div class="item">
             <div class="item-info">
               <div class="item-info-header">
                 <p id="hour"><strong>13:00</strong></p>
                 <div>
                   <p id="pet"><strong>Mel</strong></p>
-                  <p id="owner">/ João Souza</p>
+                  <p id="tutor">/ João Souza</p>
                 </div>
               </div>
               <p class="item-info-task">Corte de Unhas</p>
             </div>
-            <a href="#">Remover agendamento</a>
+            <a href="#" class="remove-item" >Remover agendamento</a>
           </div>
 
           <div class="item">
@@ -87,12 +87,12 @@
                 <p id="hour"><strong>14:00</strong></p>
                 <div>
                   <p id="pet"><strong>Bella</strong></p>
-                  <p id="owner">/ Pedro Martins</p>
+                  <p id="tutor">/ Pedro Martins</p>
                 </div>
               </div>
               <p class="item-info-task">Aplicação de Anti-pulgas</p>
             </div>
-            <a href="#">Remover agendamento</a>
+            <a href="#" class="remove-item" >Remover agendamento</a>
           </div>
 
           <div class="item">
@@ -101,13 +101,13 @@
                 <p id="hour"><strong>15:00</strong></p>
                 <div>
                   <p id="pet"><strong>Simba</strong></p>
-                  <p id="owner">/ Juliana Rocha</p>
+                  <p id="tutor">/ Juliana Rocha</p>
                 </div>
               </div>
               <p class="item-info-task">Tosa Higiênica</p>
             </div>
-            <a href="#">Remover agendamento</a>
-          </div>
+            <a href="#" class="remove-item" >Remover agendamento</a>
+          </div> -->
         </div>
       </div>
 
@@ -120,20 +120,20 @@
           <p>19h-21h</p>
         </div>
 
-        <div class="period-content">
-          <div class="item">
+        <div class="period-content" id="night">
+          <!-- <div class="item">
             <div class="item-info">
               <div class="item-info-header">
                 <p id="hour"><strong>20:00</strong></p>
                 <div>
                   <p id="pet"><strong>Max</strong></p>
-                  <p id="owner">/ Camila Santos</p>
+                  <p id="tutor">/ Camila Santos</p>
                 </div>
               </div>
               <p class="item-info-task">Limpeza de Dentes</p>
             </div>
-            <a href="#">Remover agendamento</a>
-          </div>
+            <a href="#" class="remove-item" >Remover agendamento</a>
+          </div> -->
         </div>
       </div>
     </div>
@@ -156,23 +156,23 @@
       <form action="post">
         <div class="inputs">
           <div class="text-field">
-            <label for="guardian">Nome do tutor</label>
-            <input type="text" id="guardian" name="guardian" placeholder="Nome do tutor" required>
+            <label for="form-tutor">Nome do tutor</label>
+            <input type="text" id="form-tutor" name="form-tutor" placeholder="Nome do tutor">
           </div>
 
           <div class="text-field">
-            <label for="pet">Nome do pet</label>
-            <input type="text" id="pet" name="pet" placeholder="Nome do pet" required>
+            <label for="form-pet">Nome do pet</label>
+            <input type="text" id="form-pet" name="form-pet" placeholder="Nome do pet">
           </div>
 
           <div class="text-field">
-            <label for="phone">Telefone</label>
-            <input type="tel" id="phone" name="phone" placeholder="(00) 00000-0000" required>
+            <label for="form-phone">Telefone</label>
+            <input type="text" id="form-phone" name="form-phone" placeholder="(00) 00000-0000">
           </div>
 
           <div class="text-field">
-            <label for="description-service">Descrição do serviço</label>
-            <textarea name="description-service" id="description-service" placeholder="Descrição do serviço"></textarea>
+            <label for="form-description-service">Descrição do serviço</label>
+            <textarea name="form-description-service" id="form-description-service" placeholder="Descrição do serviço"></textarea>
           </div>
 
           <div class="text-field date-hour">
@@ -188,7 +188,7 @@
               <span>Hora</span>
               <label for="form-hour" class="input-date-hour">
                 <img src="./src/assets/icons/clock.svg" alt="ícone de relógio">
-                <input type="time" name="form-hour" id="form-hour">
+                <input type="time" name="form-hour" id="form-hour" min="09:00" max="21:00" step="3600" required>
               </label>
             </div>
           </div>

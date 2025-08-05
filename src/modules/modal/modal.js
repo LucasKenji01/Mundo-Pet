@@ -20,6 +20,3 @@ containerModal.addEventListener("click", (event) => {
 closeButton.addEventListener("click", () => {
   containerModal.classList.add("display-none");
 })
-
-// openModal();
-// fecharModal();

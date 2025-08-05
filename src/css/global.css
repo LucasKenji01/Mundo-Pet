@@ -55,4 +55,14 @@
 body {
   background-color: #14151D;
   position: relative;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+@media (width >= 90em) {
+  body {
+    display: block;
+  }
 }

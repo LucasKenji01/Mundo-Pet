@@ -17,6 +17,7 @@
     top: 4.5rem;
     padding: 2.5rem 1.25rem;
     border-radius: .75rem;
+    outline: 1px solid #46474E;
 
     & .modal-header {
       display: flex;
@@ -86,15 +87,15 @@
             color: var(--content-secondary);
           }
 
-          #guardian {
+          #form-tutor {
             background-image: url(../assets/icons/user.svg);
           }
 
-          #pet {
+          #form-pet {
             background-image: url(../assets/icons/pet.svg);
           }
 
-          #phone {
+          #form-phone {
             background-image: url(../assets/icons/phone.svg);
           }
 

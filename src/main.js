@@ -13,4 +13,9 @@ import "./css/button-modal.css";
 import "./css/utils.css";
 import "./css/modal.css";
 
-import "./utils/modal.js";
+//  JS
+import "./modules/modal/modal.js";
+import "./modules/form/submit.js";
+import "./modules/schedule/show.js";
+import "./modules/schedule/remove.js";
+import "./modules/input-date/validDate.js";
